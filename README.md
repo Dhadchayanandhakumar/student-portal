@@ -1,4 +1,5 @@
-# Student Portal - Spring Boot CRUD API
+Student Portal - Full Stack CRUD Application
+
 
 A Student Management REST API built using Spring Boot, MySQL, and JPA.
 
